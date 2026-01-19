@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt – refresh-ai.com</title>
+
+    <!-- bestehendes CSS -->
+    <link rel="stylesheet" href="index.css" />
+
+    <!-- Fonts (identisch) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Michroma&family=Zen+Dots&family=Inter&display=swap"
+      rel="stylesheet"
+    />
+<link rel="stylesheet" href="responsive.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      #main-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER (identisch aufgebaut) -->
+    <div id="head">
+      <a
+        href="index.html"
+        style="display: flex; padding: 0px; margin: 0px"
+        id="no_animation"
+      >
+        <span><img src="Subtract.svg" alt="" /></span>
+      </a>
+      <a style="margin-left: auto" href="index.html#services">SERVICES</a>
+      <a href="index.html#about">ABOUT</a>
+      <a href="impressum.html">IMPRESSUM</a>
+      <a id="no_animation" href="index.html">
+        <button class="left">STARTSEITE</button>
+      </a>
+    </div>
+
+    <div id="main-content">
+      <!-- HERO / TITLE -->
+      <div id="orange" class="sent" style="display: flex; width: 100dvw;">
+        <div style="display: flex; flex-direction: column">
+          <div style="display: flex; width: 100dvw;">
+            <h1 style="margin-right: auto">QUIZ</h1>
+            <div style="border-left: 1.4px solid #010101; width: 300px"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <section style="display: flex; width: 100dvw; flex: 1">
+        <!-- linke Rasterlinien -->
+        <div style="width: 51px; border-right: 1.4px solid #010101"></div>
+        <div style="width: 99px; border-right: 1.4px solid #010101"></div>
+
+        <!-- Formularbereich -->
+        <div style="flex-grow: 1; display: flex">
+          <!-- FORM -->
+         <iframe style="padding: 50px;" data-tally-src="https://tally.so/embed/jaoD8a?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="100" frameborder="0" marginheight="0" marginwidth="0" title="Wo lohnen sich Automatisierungen mit n8n in ihrem Unternehmen
+"></iframe>
+<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+
+          <!-- rechter Abstand / Linie -->
+          <div style="flex-shrink: 0"></div>
+          <div style="width: 300px; border-left: 1.4px solid #010101; flex-shrink: 0;" ></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER (wie in index.html) -->
+    <div
+      style="display: flex; flex-direction: row; width: 100dvw; height: 300px"
+    >
+      <div
+        style="
+          height: 300px;
+          width: 51px;
+          border-right: 1.4px solid #f5f5f5;
+          flex-shrink: 0;
+          background: #010101;
+        "
+      ></div>
+      <div
+        style="
+          height: auto;
+          width: 99px;
+          border-right: 1.4px solid #f5f5f5;
+          flex-shrink: 0;
+          background: #010101;
+        "
+      ></div>
+      <div
+        style="
+          height: auto;
+          flex-grow: 1;
+          background: #010101;
+          display: flex;
+          align-items: center;
+        "
+      >
+        <h1
+          style="font-size: 48px; color: #f5f5f5; margin: 0; margin-left: 50px"
+        >
+          REFRESH-AI.COM
+        </h1>
+        <div
+          id="foot"
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-left: auto;
+            width: 299px;
+          "
+        >
+          <a style="margin: 0" href="index.html">STARTSEITE</a>
+          <a style="margin: 0" href="index.html#about">ABOUT</a>
+          <a style="margin: 0" href="impressum.html">IMPRESSUM</a>
+          <a style="margin: 0" href="index.html#services">SERVICES</a>
+        </div>
+        <div
+          style="
+            height: 100%;
+            width: 300px;
+            flex-shrink: 0;
+            background: #010101;
+            border-left: 1.4px solid #f5f5f5;
+          "
+        ></div>
+      </div>
+    </div>
+  </body>
+  <script async src="https://tally.so/widgets/embed.js"></script>
+  <script>
+    (function () {
+      const elements = Array.from(document.body.querySelectorAll("*")).filter(
+        (el) => el.offsetParent !== null
+      );
+
+      const directions = ["top", "bottom", "left", "right"];
+
+      elements.forEach((el, i) => {
+        const origTransform = el.style.transform || "";
+        const origTransition = el.style.transition || "";
+
+        const dir = directions[Math.floor(Math.random() * directions.length)];
+        let startX = 0,
+          startY = 0;
+
+        switch (dir) {
+          case "top":
+            startY = -50 - Math.random() * 100;
+            break;
+          case "bottom":
+            startY = 50 + Math.random() * 100;
+            break;
+          case "left":
+            startX = -50 - Math.random() * 100;
+            break;
+          case "right":
+            startX = 50 + Math.random() * 100;
+            break;
+        }
+
+        el.style.transition = "none";
+        el.style.transform = `translate(${startX}px, ${startY}px)`;
+        el.style.opacity = "0";
+
+        requestAnimationFrame(() => {
+          el.style.transition = `transform 0.7s cubic-bezier(.22,1,.36,1) ${
+            i * 25
+          }ms, opacity 0.7s ease ${i * 25}ms`;
+          el.style.transform = origTransform;
+          el.style.opacity = "1";
+        });
+
+        setTimeout(() => {
+          el.style.transition = origTransition;
+          el.style.transform = origTransform;
+          el.style.opacity = "";
+        }, 1000 + i * 25);
+      });
+    })();
+  </script>
+</html>

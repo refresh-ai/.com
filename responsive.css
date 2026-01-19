@@ -1,0 +1,456 @@
+/* ========================================
+   RESPONSIVE STYLES - MOBILE OPTIMIERT
+   Überschreibt inline-styles aggressiv
+   ======================================== */
+
+/* Basis: Overflow verhindern */
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  box-sizing: border-box !important;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box !important;
+}
+
+/* Mobile Geräte (bis 480px) */
+@media screen and (max-width: 480px) {
+  
+  /* ===== TYPOGRAPHY ===== */
+  h1 {
+    font-size: 32px !important;
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+    padding-top: 15px !important;
+    word-wrap: break-word !important;
+  }
+
+  p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    word-wrap: break-word !important;
+  }
+
+  #lil_header {
+    font-size: 11px !important;
+  }
+
+  a {
+    font-size: 11px !important;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+  }
+
+  button {
+    font-size: 11px !important;
+    width: calc(100vw - 30px) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 44px !important;
+    padding: 12px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  button.left {
+    width: 100% !important;
+    border-left: 1.4px solid #010101 !important;
+  }
+
+  /* ===== HEADER ===== */
+  #head {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    width: 100vw !important;
+    align-items: stretch !important;
+    padding: 10px !important;
+    gap: 8px !important;
+  }
+
+  #head a {
+    margin: 0 !important;
+    padding: 8px 12px !important;
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+  }
+
+  #head a#no_animation {
+    padding: 0 !important;
+  }
+
+  #head img {
+    height: 24px !important;
+    margin: 8px !important;
+  }
+
+  #head span {
+    border-right: none !important;
+    height: auto !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  /* ===== SECTIONS - GRID VERSTECKEN ===== */
+  section {
+    width: 100vw !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  /* Alle Grid-Spalten ausblenden */
+  section > div[style*="width: 51px"],
+  section > div[style*="width: 99px"],
+  section > div[style*="width: 187px"],
+  section > div[style*="width: 300px"],
+  div[style*="width: 51px"][style*="border-right"],
+  div[style*="width: 99px"][style*="border-right"],
+  div[style*="width: 187px"][style*="border-right"],
+  div[style*="width: 300px"][style*="border-left"],
+  div[style*="width: 300px"][style*="border-right"] {
+    display: none !important;
+  }
+
+  /* ===== ORANGE HERO SECTION ===== */
+  #orange {
+    width: 100vw !important;
+    padding: 15px 0 !important;
+  }
+
+  #orange > div {
+    width: 100vw !important;
+  }
+
+  #orange h1 {
+    font-size: 24px !important;
+    margin: 0 15px !important;
+    padding: 8px 0 !important;
+  }
+
+  #orange div[style*="background: #010101"] {
+    display: none !important;
+  }
+
+  #orange div[style*="border-right"],
+  #orange div[style*="border-left"] {
+    display: none !important;
+  }
+
+  /* ===== CONTENT BEREICHE ===== */
+  div[style*="flex-grow: 1"] {
+    width: 100% !important;
+    max-width: 100vw !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  div[style*="width: 25dvw"],
+  div[style*="width: 30dvw"] {
+    width: 100% !important;
+    max-width: calc(100vw - 30px) !important;
+    margin: 0 auto !important;
+    padding: 0 15px !important;
+  }
+
+  div[style*="margin-left: 50px"],
+  p[style*="margin-left: 50px"] {
+    margin-left: 15px !important;
+  }
+
+  div[style*="padding-left: 50px"],
+  p[style*="padding-left: 50px"] {
+    padding-left: 15px !important;
+  }
+
+  div[style*="padding: 46px"],
+  p[style*="padding: 46px"] {
+    padding: 20px 15px !important;
+  }
+
+  /* ===== SERVICES SECTION ===== */
+  #services {
+    width: 100% !important;
+    flex-direction: column !important;
+  }
+
+  #services > div {
+    width: 100% !important;
+    flex-direction: column !important;
+  }
+
+  /* Service Nummern Box */
+  div[style*="width: 187px"][style*="height: 187px"] {
+    width: 100% !important;
+    height: 100px !important;
+  }
+
+  /* Service Text */
+  #text {
+    width: calc(100% - 30px) !important;
+    margin: 0 15px !important;
+    padding: 15px 0 !important;
+  }
+
+  #text p {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Service Buttons */
+  #services button {
+    width: calc(100% - 30px) !important;
+    margin: 15px !important;
+  }
+
+  /* Quiz CTA Box */
+  div[style*="background: linear-gradient(90deg, #f5f5f5, #ffbf00, #ff6200)"] p {
+    font-size: 16px !important;
+    padding: 10px !important;
+    text-align: center !important;
+  }
+
+  div[style*="background: linear-gradient(90deg, #f5f5f5, #ffbf00, #ff6200)"] p[style*="font-size: 50px"] {
+    font-size: 20px !important;
+  }
+
+  div[style*="background: linear-gradient(90deg, #f5f5f5, #ffbf00, #ff6200)"] p[style*="font-size: 25px"] {
+    font-size: 14px !important;
+  }
+
+  /* ===== ABOUT SECTION ===== */
+  #about {
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  #about > div {
+    width: 100% !important;
+    border-right: none !important;
+    border-left: none !important;
+  }
+
+  #about pre {
+    font-size: 20px !important;
+    padding: 20px 0 !important;
+  }
+
+  .geschreibe {
+    width: 100% !important;
+  }
+
+  .geschreibe p {
+    width: 100% !important;
+    max-width: calc(100vw - 30px) !important;
+    margin: 0 15px !important;
+    padding: 15px 0 !important;
+  }
+
+  #geschreibe {
+    flex-direction: column !important;
+  }
+
+  .bild_socials {
+    width: 100% !important;
+    border-left: none !important;
+    border-top: 1.4px solid #010101 !important;
+  }
+
+  .bild_socials img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* ===== GRATIS SECTION ===== */
+  div[style*="height: 200px"] {
+    height: auto !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  div[style*="height: 200px"] h1 {
+    font-size: 28px !important;
+    margin: 15px !important;
+  }
+
+  div[style*="height: 200px"] img {
+    width: 60px !important;
+    height: auto !important;
+  }
+
+  div[style*="calc( 187px + 50px + 25dvw)"] {
+    width: 100% !important;
+  }
+
+  div[style*="calc(50px + 25dvw)"] {
+    width: 100% !important;
+    max-width: calc(100vw - 30px) !important;
+  }
+
+  #gratis button {
+    width: 100% !important;
+  }
+
+  #gratis button p {
+    margin: 0 !important;
+    padding: 12px !important;
+  }
+
+  /* ===== FOOTER ===== */
+  div[style*="height: 300px"] {
+    height: auto !important;
+    min-height: auto !important;
+    flex-direction: column !important;
+    padding: 30px 15px !important;
+  }
+
+  div[style*="height: 300px"] > div {
+    display: none !important;
+  }
+
+  div[style*="height: 300px"] > div[style*="flex-grow: 1"] {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  div[style*="height: 300px"] h1 {
+    font-size: 20px !important;
+    margin: 0 0 20px 0 !important;
+    text-align: center !important;
+  }
+
+  #foot {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: center !important;
+  }
+
+  #foot a {
+    margin: 0 !important;
+    padding: 10px 0 !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  /* ===== KONTAKT FORMULAR ===== */
+  form {
+    width: 100% !important;
+    max-width: calc(100vw - 30px) !important;
+    margin: 0 auto !important;
+    padding: 20px 15px !important;
+    gap: 20px !important;
+  }
+
+  form > div {
+    width: 100% !important;
+  }
+
+  .contact-input {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: auto !important;
+    font-size: 14px !important;
+    padding: 12px !important;
+  }
+
+  form button {
+    width: 100% !important;
+    margin: 10px 0 !important;
+  }
+
+  /* ===== IMPRESSUM ===== */
+  .impressum-text {
+    width: calc(100% - 30px) !important;
+    max-width: 100% !important;
+    margin: 0 15px !important;
+    padding: 15px 0 !important;
+  }
+
+  .impressum-text h2 {
+    font-size: 14px !important;
+    margin-top: 20px !important;
+  }
+
+  .impressum-text p {
+    margin-bottom: 15px !important;
+  }
+
+  /* ===== QUIZ IFRAME ===== */
+  iframe[data-tally-src] {
+    width: 100% !important;
+    max-width: calc(100vw - 30px) !important;
+    padding: 15px !important;
+    margin: 0 auto !important;
+  }
+
+  /* ===== UTILITY OVERRIDES ===== */
+  div[style*="border-bottom: 1.4px solid #010101"][style*="height: 50px"] {
+    height: auto !important;
+    min-height: 30px !important;
+  }
+
+  .free {
+    height: 100px !important;
+  }
+
+  /* Alle width: 100dvw auf 100vw */
+  div[style*="width: 100dvw"],
+  section[style*="width: 100dvw"] {
+    width: 100vw !important;
+    max-width: 100vw !important;
+  }
+}
+
+/* Sehr kleine Mobile Geräte (bis 320px) */
+@media screen and (max-width: 320px) {
+  h1 {
+    font-size: 24px !important;
+    margin: 0 10px !important;
+  }
+
+  p {
+    font-size: 11px !important;
+  }
+
+  #lil_header {
+    font-size: 10px !important;
+  }
+
+  button {
+    font-size: 10px !important;
+    min-height: 40px !important;
+    padding: 10px !important;
+  }
+
+  .contact-input {
+    font-size: 12px !important;
+    padding: 10px !important;
+  }
+
+  #orange h1 {
+    font-size: 20px !important;
+  }
+
+  div[style*="height: 300px"] h1 {
+    font-size: 18px !important;
+  }
+
+  #about pre {
+    font-size: 18px !important;
+  }
+}
+
+/* Hover auf Touch deaktivieren */
+@media (hover: none) and (pointer: coarse) {
+  a:hover,
+  button:hover {
+    background: initial !important;
+    color: initial !important;
+    padding: initial !important;
+  }
+}

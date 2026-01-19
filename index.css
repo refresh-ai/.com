@@ -1,0 +1,221 @@
+/* Stxling */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #010101;
+  font-size: 30px;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  height: 100dvh;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: Zen Dots;
+  font-size: 120px;
+  margin: 0 ;
+  margin-left: 150px;
+}
+
+p {
+  font-family: inter;
+  font-size: 16px;
+  margin: 0;
+}
+
+section {
+  width: 100dvw;
+  display: flex;
+}
+
+body {
+    display:flex;
+}
+
+#lil_header {
+  font-family: Michroma;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 1720px) {
+  #lil_header {
+    font-size: 18px;
+  }
+
+  p, pre {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 1560px) {
+  #lil_header {
+    font-size: 16px;
+  }
+
+  p, pre {
+    font-size: 13px;
+  }
+}
+
+a {
+    font-family: Michroma;
+    color: #010101;
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 70px;
+    text-decoration: none;
+    transition: 0.3s;
+    padding: 0;
+    border: none;
+    height: auto;
+}
+
+#head a:not(#no_animation):hover{
+  background: linear-gradient(90deg, #f5f5f5, #FFBF00, #FF6200);
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10.5px;
+  padding-bottom: 10.4px;
+  border-left: 1px solid #010101;
+  border-right: 1px solid #010101;
+}
+
+#foot a {
+  color: #f5f5f5;
+}
+
+#foot a:hover {
+  background: linear-gradient(90deg, #f5f5f5, #FFBF00, #FF6200);
+  padding: 20px;
+  color: #010101;
+}
+
+button {
+    color: #f5f5f5 ;
+    background: #010101;
+    height: 49.5px;
+    width: 300px !important;
+    border: none;
+    border-left: 1.4px solid #010101 !important;
+    border-top: 1.4px solid #010101;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Michroma;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+button.left {
+  width: 300px !important;
+  border-left: 1.4px solid #010101 !important;
+  border-top: none ;
+  border-right: 0px !important;
+  padding: 0px;
+}
+
+button:hover {
+  background: #f5f5f5;
+  color: #010101;
+  padding-left: 20px;
+}
+
+
+#butn {
+  background: #010101; 
+  color: #f5f5f5;
+  border-left: none !important;
+  transition: 0.2s;
+  padding: 0px;
+}
+
+#butn:hover {
+  background: #f5f5f5;
+  color: #010101;
+  padding: 20px !important;
+}
+
+#butonnn:hover {
+  border: 1.4px solid #010101;
+}
+
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.zen-dots-regular {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+/*head*/ 
+
+#head {
+    display: flex;
+    height: 50px;
+    align-items: center;
+  }
+
+#head img {
+  height: 30px;
+  margin-left: 10px;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+
+
+#head span {
+  border-right: 1.5px #010101 solid;
+  height: 49.5px;
+}
+
+#orange {
+  background: linear-gradient(90deg, #f5f5f5, #FFBF00, #FF6200);
+  border-top: 1.4px solid #010101;
+  border-bottom: 1.4px solid #010101 
+}
+
+.sent {
+  display: flex;
+  width: 100dvw;
+}
+
+
+/* chatti schatzi */ 
+
+.contact-input {
+  background: #f5f5f5;
+  border: 1.4px solid #010101;
+  padding: 15px;
+  font-family: Inter;
+  font-size: 16px;
+  outline: none;
+}
+
+.contact-input:focus {
+  background: #fff;
+}
+
